@@ -1,0 +1,20 @@
+[package]
+name = "sigma-pad"
+version = "2.0.0"
+edition = "2021"
+rust-version = "1.88"
+description = "Sigma-Pad 2.0 – minimalistischer LaTeX-Texteditor"
+
+[dependencies]
+eframe = { version = "0.27", features = ["persistence"] }
+rfd = "0.14"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[build-dependencies]
+winres = "0.1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true
