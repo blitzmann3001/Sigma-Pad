@@ -4,6 +4,8 @@ version = "2.0.0"
 edition = "2021"
 rust-version = "1.88"
 description = "Sigma-Pad 2.0 – minimalistischer LaTeX-Texteditor"
+license = "MIT"
+readme = "README.md"
 
 [dependencies]
 eframe = { version = "0.27", features = ["persistence"] }
